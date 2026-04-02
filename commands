@@ -1,0 +1,176 @@
+Username: ganeshsnp987
+Password: github@92
+
+**Debian/Ubuntu
+For the latest stable version for your release of Debian/Ubuntu
+# apt-get install git
+
+For Ubuntu, this PPA provides the latest stable upstream Git version
+# add-apt-repository ppa:git-core/ppa # apt update; apt install git
+
+**Fedora
+# yum install git (up to Fedora 21)
+# dnf install git (Fedora 22 and later)
+
+==To make git repo:
+make a folder and run command- git init
+
+==to provide user details to git:
+git config --global user.name "ganesh"
+git config --global user.email "ganesh@gmail.com"
+
+==To see user configuration:
+git config --list
+
+==To see status of stagging area:
+git status
+
+==To add file in stagging area:
+git add sample-1.txt  //add single file
+git add . // add multiple files 
+
+==To commit files in stagging area:
+git commit -m "<commit message>"
+
+==To check commit history:
+git log
+git log --oneline  //to seecommit history in one line
+
+==To add remote repo to local repo:
+git remote add origin <url of remote repo>
+
+==To set remote repo:
+git remote set-url origin <repo url>
+
+==To check current set repo:
+git remote -v
+ 
+
+
+==Create git repo on git hub and copy repo url and run below command:
+git clone <url of github repo>  
+It creates local repo in our system with same name as in github
+now make some sample files in this repo and then git add and git commit.
+
+==To push code in remote repo(git repo):
+git push
+enter username 
+enter tocken 
+
+=To store user credential permanently:
+git config --global credential.helper store
+
+==To update local repo:
+git pull
+
+**Branching and Merging:
+==To check branches in local repo:
+git branch
+
+==To create new branch:
+git branch <new-branch-name>
+
+note: When you create a new branch, main branch data copied in new branch automatically.
+
+==To push to remote repo:
+git push origin <branch name>
+
+==To pull from Remote repo:
+git pull origin <branch name>
+
+==To switch branch:
+git switch <branch-name>
+git checkout -b <branch-name>
+
+==To delete branch:
+git delete -d <branch name> 
+
+==To merge branch: we used pulling mechanism to merge branch
+git merge <branch-name>
+
+Octopus merge:
+git merge <branch1> <branch2> <branch3> ...
+
+==Reset in Git: clear stagged file
+git reset <file_name>
+
+Reset in Git: clear working space and stagged file
+git reset --hard
+
+
+**Pull request:
+Goto github repo, create new branch then add some files on this new branch then create pull request.
+
+**Rollback in git:
+we can rollback with two ways reset and revert.
+reset:undo local changes to the state of git repo
+git reset --hard <commit id>
+
+Before commit: Reset command used
+After commit: Revert command used
+
+**Revert: undo the existing commit
+git revert <commit id>
+
+==Git ignore:
+It is used for to ignore file format which we mention in .gitignore file
+Create one hidden file .gitignore  and enter file format which we want to ignore.
+
+vi .gitignore
+*.css
+*.java
+:wq
+
+git add .gitignore
+git commit -m "exclude css and java files"
+git push
+
+==Stash in Git:
+Stash changes: 
+git stash
+
+Stash changes with a message: 
+git stash save "Your message here"
+
+List stashed changes: 
+git stash list
+
+Apply stashed changes:  This command applies the most recently stashed changes to your working directory.
+git stash apply
+
+Apply specific stash: 
+git stash apply stash@{n}
+
+Apply and drop stashed changes: This command applies the most recently stashed changes and then removes them from the stash list.
+git stash pop
+
+Drop stashed changes: This command removes the most recently stashed changes without applying them.
+git stash drop
+
+Clear all stashed changes:
+git stash clear
+
+==Remove untracked files in git:
+git clean -n (dry run)
+git clean -f (forcefully)
+
+==Tags in git:
+To apply tag to the commit id:
+git tag -a <tag_name> -m <meaasge> <commit_id>
+
+to see the list of tags:
+git tag
+
+to see the particiular commit using tag:
+git show <tag_name>
+
+to delete as tag:
+git tag -d <tag_name>
+
+
+
+
+
+
+
+
